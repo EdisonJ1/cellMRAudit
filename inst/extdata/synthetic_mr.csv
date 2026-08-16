@@ -1,0 +1,8 @@
+gene_id,cell_type,outcome,pval,nsnp,beta
+GENE1,B_cell,trait_x,0.001,2,0.20
+GENE1,T_cell,trait_x,0.020,1,-0.10
+GENE1,Monocyte,trait_x,0.003,3,0.30
+GENE2,B_cell,trait_x,0.200,1,0.05
+GENE2,T_cell,trait_x,0.0005,4,-0.25
+GENE3,NK_cell,trait_x,0.040,1,0.12
+

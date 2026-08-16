@@ -1,0 +1,16 @@
+Package: cellMRAudit
+Type: Package
+Title: Audit Cell-Resolved Mendelian Randomization Evidence Chains
+Version: 0.1.0
+Authors@R: person("Zhiping", "Jia", email = "jzp0517@gmail.com", role = c("aut", "cre"))
+Description: Dependency-light quality-control helpers for cell-resolved
+    Mendelian randomization workflows. The package builds composite gene-cell
+    keys, detects unsafe joins and row inflation, applies cell-wise false
+    discovery rate correction, checks sensitivity-test eligibility, prioritizes
+    colocalized signals, and summarizes independent replication.
+License: MIT + file LICENSE
+URL: https://github.com/EdisonJ1/cellMRAudit
+BugReports: https://github.com/EdisonJ1/cellMRAudit/issues
+Encoding: UTF-8
+RoxygenNote: 7.3.2
+NeedsCompilation: no

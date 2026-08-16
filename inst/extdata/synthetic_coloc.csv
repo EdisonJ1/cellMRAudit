@@ -1,0 +1,6 @@
+gene_id,cell_type,outcome,pp_h4,beta
+GENE1,B_cell,trait_x,0.90,0.20
+GENE1,Monocyte,trait_x,0.82,0.30
+GENE2,T_cell,trait_x,0.78,-0.25
+GENE3,NK_cell,trait_x,0.30,0.12
+

@@ -1,0 +1,5 @@
+gene_id,cell_type,outcome,test,p_value,statistic
+GENE1,B_cell,trait_x,heterogeneity,0.010,9.8
+GENE1,T_cell,trait_x,heterogeneity,0.010,9.8
+GENE1,Monocyte,trait_x,heterogeneity,0.010,9.8
+

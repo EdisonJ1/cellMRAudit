@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use cellMRAudit, please cite this software."
+title: "cellMRAudit: Audit Cell-Resolved Mendelian Randomization Evidence Chains"
+type: software
+authors:
+  - family-names: Jia
+    given-names: Zhiping
+    email: jzp0517@gmail.com
+version: 0.1.0
+date-released: 2026-08-14
+license: MIT
+repository-code: "https://github.com/EdisonJ1/cellMRAudit"
+url: "https://github.com/EdisonJ1/cellMRAudit"

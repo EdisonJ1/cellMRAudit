@@ -1,0 +1,6 @@
+gene_id,cell_type,outcome,beta,fdr
+GENE1,B_cell,trait_x,0.18,0.010
+GENE1,Monocyte,trait_x,0.10,0.200
+GENE2,T_cell,trait_x,-0.20,0.020
+GENE3,NK_cell,trait_x,-0.08,0.010
+

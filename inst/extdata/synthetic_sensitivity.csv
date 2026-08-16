@@ -1,0 +1,13 @@
+gene_id,cell_type,outcome,test,p_value,statistic
+GENE1,B_cell,trait_x,directionality,0.001,12.0
+GENE1,T_cell,trait_x,directionality,0.010,8.0
+GENE1,Monocyte,trait_x,directionality,0.001,14.0
+GENE2,B_cell,trait_x,directionality,0.040,5.0
+GENE2,T_cell,trait_x,directionality,0.002,11.0
+GENE3,NK_cell,trait_x,directionality,0.030,6.0
+GENE1,B_cell,trait_x,heterogeneity,0.400,0.7
+GENE1,Monocyte,trait_x,heterogeneity,0.600,1.0
+GENE2,T_cell,trait_x,heterogeneity,0.300,2.4
+GENE1,Monocyte,trait_x,pleiotropy,0.800,0.02
+GENE2,T_cell,trait_x,pleiotropy,0.700,-0.01
+
